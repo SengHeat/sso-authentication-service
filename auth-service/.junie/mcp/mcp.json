@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/Users/macbook/Library/Application Support/Herd/bin/php85",
+            "args": [
+                "/Users/macbook/DRSB-Workplace/Learning-Core/SSO_SERVICE/auth-service/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
